@@ -1,4 +1,4 @@
-#Q: I clicked play but it isn't display information.
+# Q: I clicked play but it isn't display information.
 
 A: Tap the graph
 
