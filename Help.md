@@ -1,3 +1,7 @@
+#Q: I clicked play but it isn't display information.
+
+A: Tap the graph
+
 # Q: Why is it 'unavailable'?
 <img width="1918" height="700" alt="image" src="https://github.com/user-attachments/assets/3fd8c729-841a-4c45-939e-36aecc0105c8" />
 
